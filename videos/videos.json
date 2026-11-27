@@ -1,6 +1,18 @@
 {
  "Coaching": [
   {
+   "datei": "coaching-nicht-jeder-muss-gleich-schnell-sein",
+   "titel": "Nicht jeder muss gleich schnell sein",
+   "quer": false,
+   "dauer": 68
+  },
+  {
+   "datei": "coaching-die-besten-gespraeche",
+   "titel": "Die besten Gespräche entstehen unterwegs",
+   "quer": false,
+   "dauer": 76
+  },
+  {
    "datei": "coaching-erfolg-ist-mehr-als-eine-zahl",
    "titel": "Erfolg ist mehr als eine Zahl",
    "quer": false,
