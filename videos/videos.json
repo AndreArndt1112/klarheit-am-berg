@@ -1,13 +1,25 @@
 {
  "Coaching": [
   {
+   "datei": "coaching-warum-ich-das-mache",
+   "titel": "Warum ich das mache",
+   "quer": false,
+   "dauer": 61
+  },
+  {
+   "datei": "coaching-vertrauen-statt-kontrolle",
+   "titel": "Vertrauen statt Kontrolle",
+   "quer": false,
+   "dauer": 67
+  },
+  {
    "datei": "coaching-nicht-jeder-muss-gleich-schnell-sein",
    "titel": "Nicht jeder muss gleich schnell sein",
    "quer": false,
    "dauer": 68
   },
   {
-   "datei": "coaching-die-besten-gespraeche",
+   "datei": "coaching-die-besten-gesprache-entstehen-unterwegs",
    "titel": "Die besten Gespräche entstehen unterwegs",
    "quer": false,
    "dauer": 76
