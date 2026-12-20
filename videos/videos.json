@@ -1,6 +1,24 @@
 {
  "Coaching": [
   {
+   "datei": "coaching-wer-bestimmt-wann-schluss-ist",
+   "titel": "Wer bestimmt, wann Schluss ist",
+   "quer": false,
+   "dauer": 62
+  },
+  {
+   "datei": "coaching-vom-korn-zum-brot",
+   "titel": "Vom Korn zum Brot",
+   "quer": false,
+   "dauer": 64
+  },
+  {
+   "datei": "coaching-mit-wem-redest-du",
+   "titel": "Mit wem redest du",
+   "quer": false,
+   "dauer": 52
+  },
+  {
    "datei": "coaching-warum-ich-das-mache",
    "titel": "Warum ich das mache",
    "quer": false,
