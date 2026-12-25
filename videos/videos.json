@@ -1,6 +1,12 @@
 {
  "Coaching": [
   {
+   "datei": "coaching-nebeneinander-statt-gegenuber",
+   "titel": "Nebeneinander statt gegenüber",
+   "quer": false,
+   "dauer": 60
+  },
+  {
    "datei": "coaching-wer-bestimmt-wann-schluss-ist",
    "titel": "Wer bestimmt, wann Schluss ist",
    "quer": false,
